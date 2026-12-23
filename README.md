@@ -1,23 +1,38 @@
-# Python Terminal Quiz Game
+
+# QuizCraft: Flashcard & Quiz Trainer
 
 ## Description
-A simple quiz game built using Python.
+QuizCraft is a Python-based quiz application that allows
+players to practise questions from different subject decks.
 
 ## Features
-- Reads questions from a text file.
-- Checks user answers.
-- Calculates score and percentage.
-- Displays correct answers for wrong responses.
-- Shuffles questions randomly.
+- Two quiz decks: Python and DBMS.
+- Typed and multiple-choice questions.
+- Classes for Question, Deck and QuizSession.
+- Player progress saved using JSON.
+- Separate progress for different players.
+- Statistics showing attempts and best scores.
+- Progress remains saved after closing the program.
 
 ## Technologies Used
 - Python
+- Classes and Object-Oriented Programming
+- JSON
 - File Handling
-- Functions
-- Loops
+- Functions and Loops
 - Random Module
 
-## How to Run
-Run the command:
+## Project Files
+- main.py - Main menu and quiz application.
+- models.py - Question, Deck and QuizSession classes.
+- storage.py - Progress saving and statistics.
+- decks.json - Quiz questions and decks.
+- progress.json - Automatically created player records.
 
-py quiz.py
+## How to Run
+1. Install Python.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run:
+
+py main.py
