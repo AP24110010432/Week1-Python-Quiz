@@ -1,0 +1,101 @@
+
+{
+  "decks": [
+    {
+      "name": "Python",
+      "questions": [
+        {
+          "text": "What is the output of 2 + 3?",
+          "answer": "5"
+        },
+        {
+          "text": "Which keyword is used to define a function?",
+          "answer": "def"
+        },
+        {
+          "text": "Which data type stores True or False?",
+          "answer": "bool"
+        },
+        {
+          "text": "Which function displays output in Python?",
+          "answer": "print"
+        },
+        {
+          "text": "What is the extension of a Python file?",
+          "answer": ".py"
+        },
+        {
+          "text": "Which symbol is used for comments in Python?",
+          "answer": "#"
+        },
+        {
+          "text": "Which of these is a Python collection?",
+          "answer": "B",
+          "choices": [
+            "A) Integer",
+            "B) List",
+            "C) Boolean",
+            "D) Float"
+          ]
+        },
+        {
+          "text": "Which keyword is used to repeat code over a sequence?",
+          "answer": "C",
+          "choices": [
+            "A) if",
+            "B) def",
+            "C) for",
+            "D) import"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DBMS",
+      "questions": [
+        {
+          "text": "What does DBMS stand for?",
+          "answer": "Database Management System"
+        },
+        {
+          "text": "What does SQL stand for?",
+          "answer": "Structured Query Language"
+        },
+        {
+          "text": "Which key uniquely identifies a record?",
+          "answer": "A",
+          "choices": [
+            "A) Primary Key",
+            "B) Foreign Key",
+            "C) Candidate Key",
+            "D) Alternate Key"
+          ]
+        },
+        {
+          "text": "Which command is used to retrieve data?",
+          "answer": "B",
+          "choices": [
+            "A) DELETE",
+            "B) SELECT",
+            "C) UPDATE",
+            "D) DROP"
+          ]
+        },
+        {
+          "text": "What is a table made up of?",
+          "answer": "Rows and columns"
+        },
+        {
+          "text": "Which SQL command adds new records?",
+          "answer": "C",
+          "choices": [
+            "A) SELECT",
+            "B) UPDATE",
+            "C) INSERT",
+            "D) DROP"
+          ]
+        }
+      ]
+    }
+  ]
+}
