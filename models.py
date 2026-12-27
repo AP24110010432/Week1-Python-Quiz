@@ -1,5 +1,4 @@
 
-import random
 from datetime import datetime
 
 
@@ -7,25 +6,39 @@ class Question:
     def __init__(self, text, answer, choices=None):
         self.text = text
         self.answer = str(answer).strip()
-        self.choices = choices
+        self.choices = choices or []
 
     def check(self, user_answer):
         user_answer = user_answer.strip()
 
-        if self.choices:
-            if user_answer.upper() == self.answer.upper():
+        if not self.choices:
+            return user_answer.lower() == self.answer.lower()
+
+        correct_answer = self.answer
+
+        # Check if the answer is stored as A, B, C or D
+        if len(correct_answer) == 1 and correct_answer.upper() in "ABCD":
+            correct_index = ord(correct_answer.upper()) - ord("A")
+
+            if user_answer.upper() == correct_answer.upper():
                 return True
 
-            # Also accept the full correct option text
-            correct_index = ord(self.answer.upper()) - ord("A")
             if 0 <= correct_index < len(self.choices):
                 correct_text = self.choices[correct_index]
                 correct_text = correct_text.split(")", 1)[-1].strip()
                 return user_answer.lower() == correct_text.lower()
 
-            return False
+        # Check if the answer is stored as the full answer
+        if user_answer.lower() == correct_answer.lower():
+            return True
 
-        return user_answer.lower() == self.answer.lower()
+        for choice in self.choices:
+            choice_text = choice.split(")", 1)[-1].strip()
+
+            if choice_text.lower() == correct_answer.lower():
+                return user_answer.lower() == choice_text.lower()
+
+        return False
 
 
 class Deck:
@@ -34,12 +47,15 @@ class Deck:
         self.questions = []
 
         for item in questions:
-            question = Question(
-                item["text"],
-                item["answer"],
-                item.get("choices")
-            )
-            self.questions.append(question)
+            if isinstance(item, Question):
+                self.questions.append(item)
+            else:
+                question = Question(
+                    item["text"],
+                    item["answer"],
+                    item.get("choices")
+                )
+                self.questions.append(question)
 
 
 class QuizSession:
@@ -48,11 +64,9 @@ class QuizSession:
 
     def run(self):
         score = 0
-        questions = self.deck.questions.copy()
-        random.shuffle(questions)
+        questions = self.deck.questions
 
-        print("\nStarting", self.deck.name, "Quiz!")
-        print("-----------------------------")
+        print("\n==========", self.deck.name, "==========")
 
         for number, question in enumerate(questions, start=1):
             print("\nQuestion", number)
@@ -62,14 +76,20 @@ class QuizSession:
                 for choice in question.choices:
                     print(choice)
 
-            user_answer = input("Your answer: ")
+            user_answer = input("Your answer: ").strip()
 
             if question.check(user_answer):
                 print("Correct!")
                 score += 1
             else:
-                print("Wrong!")
-                print("Correct answer:", question.answer)
+                print("Incorrect!")
+
+                if question.choices and len(question.answer) == 1:
+                    index = ord(question.answer.upper()) - ord("A")
+                    if 0 <= index < len(question.choices):
+                        print("Correct answer:", question.choices[index])
+                else:
+                    print("Correct answer:", question.answer)
 
         result = {
             "deck": self.deck.name,

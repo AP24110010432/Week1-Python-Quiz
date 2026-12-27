@@ -70,3 +70,39 @@ def show_stats(player_name):
         print("\nDeck:", deck_name)
         print("Attempts:", attempts)
         print("Best Score:", round(best_percentage, 2), "%")
+
+
+def save_deck(deck):
+    try:
+        with open("decks.json", "r") as file:
+            data = json.load(file)
+
+        for existing in data["decks"]:
+            if existing["name"].lower() == deck.name.lower():
+                print("A deck with this name already exists.")
+                return False
+
+        new_questions = []
+
+        for question in deck.questions:
+            new_questions.append({
+                "text": question.text,
+                "answer": question.answer,
+                "choices": question.choices
+            })
+
+        data["decks"].append({
+            "name": deck.name,
+            "questions": new_questions
+        })
+
+        with open("decks.json", "w") as file:
+            json.dump(data, file, indent=4)
+
+        print("Online deck saved successfully!")
+        return True
+
+    except (FileNotFoundError, KeyError, json.JSONDecodeError):
+        print("Could not save the deck.")
+        return False
+
