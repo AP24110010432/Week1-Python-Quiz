@@ -1,101 +1,155 @@
-
 {
-  "decks": [
-    {
-      "name": "Python",
-      "questions": [
+    "decks": [
         {
-          "text": "What is the output of 2 + 3?",
-          "answer": "5"
+            "name": "Python",
+            "questions": [
+                {
+                    "text": "What is the output of 2 + 3?",
+                    "answer": "5"
+                },
+                {
+                    "text": "Which keyword is used to define a function?",
+                    "answer": "def"
+                },
+                {
+                    "text": "Which data type stores True or False?",
+                    "answer": "bool"
+                },
+                {
+                    "text": "Which function displays output in Python?",
+                    "answer": "print"
+                },
+                {
+                    "text": "What is the extension of a Python file?",
+                    "answer": ".py"
+                },
+                {
+                    "text": "Which symbol is used for comments in Python?",
+                    "answer": "#"
+                },
+                {
+                    "text": "Which of these is a Python collection?",
+                    "answer": "B",
+                    "choices": [
+                        "A) Integer",
+                        "B) List",
+                        "C) Boolean",
+                        "D) Float"
+                    ]
+                },
+                {
+                    "text": "Which keyword is used to repeat code over a sequence?",
+                    "answer": "C",
+                    "choices": [
+                        "A) if",
+                        "B) def",
+                        "C) for",
+                        "D) import"
+                    ]
+                }
+            ]
         },
         {
-          "text": "Which keyword is used to define a function?",
-          "answer": "def"
+            "name": "DBMS",
+            "questions": [
+                {
+                    "text": "What does DBMS stand for?",
+                    "answer": "Database Management System"
+                },
+                {
+                    "text": "What does SQL stand for?",
+                    "answer": "Structured Query Language"
+                },
+                {
+                    "text": "Which key uniquely identifies a record?",
+                    "answer": "A",
+                    "choices": [
+                        "A) Primary Key",
+                        "B) Foreign Key",
+                        "C) Candidate Key",
+                        "D) Alternate Key"
+                    ]
+                },
+                {
+                    "text": "Which command is used to retrieve data?",
+                    "answer": "B",
+                    "choices": [
+                        "A) DELETE",
+                        "B) SELECT",
+                        "C) UPDATE",
+                        "D) DROP"
+                    ]
+                },
+                {
+                    "text": "What is a table made up of?",
+                    "answer": "Rows and columns"
+                },
+                {
+                    "text": "Which SQL command adds new records?",
+                    "answer": "C",
+                    "choices": [
+                        "A) SELECT",
+                        "B) UPDATE",
+                        "C) INSERT",
+                        "D) DROP"
+                    ]
+                }
+            ]
         },
         {
-          "text": "Which data type stores True or False?",
-          "answer": "bool"
-        },
-        {
-          "text": "Which function displays output in Python?",
-          "answer": "print"
-        },
-        {
-          "text": "What is the extension of a Python file?",
-          "answer": ".py"
-        },
-        {
-          "text": "Which symbol is used for comments in Python?",
-          "answer": "#"
-        },
-        {
-          "text": "Which of these is a Python collection?",
-          "answer": "B",
-          "choices": [
-            "A) Integer",
-            "B) List",
-            "C) Boolean",
-            "D) Float"
-          ]
-        },
-        {
-          "text": "Which keyword is used to repeat code over a sequence?",
-          "answer": "C",
-          "choices": [
-            "A) if",
-            "B) def",
-            "C) for",
-            "D) import"
-          ]
+            "name": "Online General Knowledge",
+            "questions": [
+                {
+                    "text": "What does GHz stand for?",
+                    "answer": "D",
+                    "choices": [
+                        "A) Gigahatz",
+                        "B) Gigahetz",
+                        "C) Gigahotz",
+                        "D) Gigahertz"
+                    ]
+                },
+                {
+                    "text": "Who is the main antagonist of Christopher Nolan's 2012 film \"The Dark Knight Rises\"?",
+                    "answer": "A",
+                    "choices": [
+                        "A) Bane",
+                        "B) The Riddler",
+                        "C) The Joker",
+                        "D) CIA"
+                    ]
+                },
+                {
+                    "text": "Whose signature guitar technique is called the \"windmill\"?",
+                    "answer": "A",
+                    "choices": [
+                        "A) Pete Townshend",
+                        "B) Eddie Van Halen",
+                        "C) Jimi Hendrix",
+                        "D) Jimmy Page"
+                    ]
+                },
+                {
+                    "text": "What was the official German currency until 2002?",
+                    "answer": "D",
+                    "choices": [
+                        "A) Pound sterling",
+                        "B) Frank",
+                        "C) Reichtoken",
+                        "D) Mark"
+                    ]
+                },
+                {
+                    "text": "Which famous rapper is featured in Jack \u00dc (Skrillex and Diplo)'s 2015 single called \"Febreze\"?",
+                    "answer": "B",
+                    "choices": [
+                        "A) Fatman Scoop",
+                        "B) 2 Chainz",
+                        "C) Kendrick Lamar",
+                        "D) Future"
+                    ]
+                }
+            ]
         }
-      ]
-    },
-    {
-      "name": "DBMS",
-      "questions": [
-        {
-          "text": "What does DBMS stand for?",
-          "answer": "Database Management System"
-        },
-        {
-          "text": "What does SQL stand for?",
-          "answer": "Structured Query Language"
-        },
-        {
-          "text": "Which key uniquely identifies a record?",
-          "answer": "A",
-          "choices": [
-            "A) Primary Key",
-            "B) Foreign Key",
-            "C) Candidate Key",
-            "D) Alternate Key"
-          ]
-        },
-        {
-          "text": "Which command is used to retrieve data?",
-          "answer": "B",
-          "choices": [
-            "A) DELETE",
-            "B) SELECT",
-            "C) UPDATE",
-            "D) DROP"
-          ]
-        },
-        {
-          "text": "What is a table made up of?",
-          "answer": "Rows and columns"
-        },
-        {
-          "text": "Which SQL command adds new records?",
-          "answer": "C",
-          "choices": [
-            "A) SELECT",
-            "B) UPDATE",
-            "C) INSERT",
-            "D) DROP"
-          ]
-        }
-      ]
-    }
-  ]
+    ]
 }
